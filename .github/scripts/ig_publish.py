@@ -111,6 +111,12 @@ def already_live(it):
     return None
 
 
+def is_token_error(ex):
+    """Anahtar kaynaklı hata mı (geçersiz / süresi dolmuş / iptal edilmiş)? Instagram/Facebook bunu OAuthException kod 190 ile döner."""
+    s = str(ex)
+    return '"code": 190' in s or 'Malformed access token' in s or 'Error validating access token' in s
+
+
 def refresh_token(st):
     """Haftada bir: IG_TOKEN'ı yenile ve GH_PAT varsa GitHub secret'ını güncelle."""
     pat, repo = os.environ.get('GH_PAT'), os.environ.get('GITHUB_REPOSITORY')
@@ -188,6 +194,14 @@ def main():
             st['tries'].pop(it['id'], None)
             print('paylaşıldı:', it['kind'], it['id'], mid)
         except Exception as ex:  # noqa: BLE001
+            if is_token_error(ex):
+                # Anahtar geçersiz: gönderinin kendisinde sorun yok. Deneme sayılmaz, "atlandı" yazılmaz —
+                # anahtar yenilenince (6 saat içinde) aynı gönderi paylaşılır. Diğerlerini de denemeye gerek yok.
+                print('HATA: IG_TOKEN geçersiz ya da iptal edilmiş (Instagram kod 190). Paylaşım yapılmadı.\n'
+                      '  Çözüm: Meta for Developers\'tan yeni erişim anahtarı alıp GitHub → Settings → Secrets → Actions → IG_TOKEN\'ı güncelle.\n'
+                      f'  Ayrıntı: {str(ex)[:300]}')
+                failed = True
+                break
             n = st['tries'].get(it['id'], 0) + 1
             st['tries'][it['id']] = n
             print(f'HATA ({n}/{MAX_TRIES}):', it['id'], ex)
