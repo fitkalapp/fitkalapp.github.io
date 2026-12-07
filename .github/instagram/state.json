@@ -522,8 +522,6 @@
   "2026-12-04_post_93_mit": "3 deneme başarısız: GET 17841423519594731/media: 400 {\"message\": \"Malformed access token\", \"code\": 190, \"type\": \"OAuthException\", \"fbtrace_id\": \"ApHXuMAKUz1rXCR3poFualk\"}",
   "2026-12-04_sabah_G57_1sabah_test_protein": "3 deneme başarısız: GET 17841423519594731/stories: 400 {\"message\": \"Malformed access token\", \"code\": 190, \"type\": \"OAuthException\", \"fbtrace_id\": \"AEtiGwXS2sUQXbN-Q-R-gbJ\"}",
   "2026-12-05_aksam_G58_2aksam_app_olcu": "3 deneme başarısız: GET 17841423519594731/stories: 400 {\"message\": \"Malformed access token\", \"code\": 190, \"type\": \"OAuthException\", \"fbtrace_id\": \"AEVk2ghs4RGRJeUeCUftKBG\"}",
-  "2026-12-05_post_94_soz": "3 deneme başarısız: GET 17841423519594731/media: 400 {\"message\": \"Malformed access token\", \"code\": 190, \"type\": \"OAuthException\", \"fbtrace_id\": \"A6efgZGULVIZ3zKqqFYS-HV\"}",
-  "2026-12-05_reels_27_FitKal_Atistirma150_10sn": "3 deneme başarısız: GET 17841423519594731/media: 400 {\"message\": \"Malformed access token\", \"code\": 190, \"type\": \"OAuthException\", \"fbtrace_id\": \"A5BGrYFIimRs6Sb_6bJXI0F\"}",
   "2026-12-05_sabah_G58_1sabah_hareket_band": "3 deneme başarısız: GET 17841423519594731/stories: 400 {\"message\": \"Malformed access token\", \"code\": 190, \"type\": \"OAuthException\", \"fbtrace_id\": \"AyzofDL53vcNpdOhm4EGct6\"}"
  },
  "tries": {
@@ -532,8 +530,6 @@
   "2026-12-04_post_93_mit": 3,
   "2026-12-04_sabah_G57_1sabah_test_protein": 3,
   "2026-12-05_aksam_G58_2aksam_app_olcu": 3,
-  "2026-12-05_post_94_soz": 3,
-  "2026-12-05_reels_27_FitKal_Atistirma150_10sn": 3,
   "2026-12-05_sabah_G58_1sabah_hareket_band": 3
  }
 }
