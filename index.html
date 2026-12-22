@@ -70,6 +70,8 @@
     .nav-links a { text-decoration: none; font-weight: 600; font-size: 14.5px; color: var(--ink-2); padding: 10px 14px; border-radius: 99px; transition: color .2s, background .2s; }
     .nav-links a:hover { color: var(--deep); background: rgba(18,48,36,.06); }
     .nav-links a.btn, .nav-links a.btn:hover { color: #fff; background: var(--deep); padding: 0 22px; margin-left: 8px; }
+    .nav-links a.diyetisyen { border: 1.5px solid var(--deep); color: var(--deep); margin-left: 6px; white-space: nowrap; }
+    @media (min-width: 901px) and (max-width: 1100px) { .nav-links a { padding-left: 8px; padding-right: 8px; font-size: 13.5px; } .nav-links a.btn, .nav-links a.btn:hover { padding: 0 14px; margin-left: 4px; } }
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px;
       padding: 0 22px; border-radius: 99px; font-weight: 700; font-size: 15px; text-decoration: none; cursor: pointer; border: 0;
@@ -331,6 +333,7 @@
       .nav-links { position: absolute; left: 12px; right: 12px; top: 70px; flex-direction: column; align-items: stretch; gap: 2px; padding: 10px; border-radius: 22px; background: var(--paper); border: 1px solid var(--line); box-shadow: 0 24px 50px -20px rgba(11,33,26,.35); opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .25s, transform .25s var(--ease), visibility .25s; }
       .nav-links a { padding: 14px 16px; font-size: 16px; color: var(--deep); }
       .nav-links a.btn { margin: 6px 0 0; min-height: 50px; }
+      .nav-links a.diyetisyen { margin: 6px 0 0; min-height: 50px; display: flex; align-items: center; justify-content: center; }
       .menu-open .nav-links { opacity: 1; visibility: visible; transform: none; }
       .menu-btn { display: grid; }
       header.menu-open { background: rgba(246,241,230,.96); }
@@ -466,6 +469,7 @@
         <a href="#sss">SSS</a>
         <a href="./destek.html">Destek</a>
         <a href="#indir" class="btn btn-dark">Ücretsiz İndir</a>
+        <a href="https://panel.fitkalapp.com" class="diyetisyen">Diyetisyen Girişi</a>
       </nav>
       <button class="menu-btn" aria-label="Menüyü aç" aria-expanded="false" aria-controls="menu"><span></span></button>
     </div>
@@ -810,6 +814,7 @@
           <h4>Destek &amp; Yasal</h4>
           <ul>
             <li><a href="./destek.html">Destek &amp; SSS</a></li>
+            <li><a href="https://panel.fitkalapp.com">Diyetisyen Girişi</a></li>
             <li><a href="./gizlilik-politikasi.html">KVKK Aydınlatma Metni &amp; Gizlilik</a></li>
             <li><a href="./acik-riza-metni.html">Açık Rıza Metni</a></li>
             <li><a href="./kullanim-kosullari.html">Kullanım Koşulları</a></li>
